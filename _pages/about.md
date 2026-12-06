@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 🧑‍🎓 About me
-I'm a Ph.D student at School of Biomedical Engineering, University of Science and Technology of China. I'm also pursuing my doctoral studies at the Shanghai Innovation Institute (上海创智学院) through a joint program, advised by Prof. [Xiaosong Wang](https://scholar.google.com/citations?user=c66GnOEAAAAJ&hl=en), Prof. [Xin Gao](http://sibet.cas.cn/sourcedb/zw/yjdw/yjy/201306/t20130621_3879548.html), and Prof. [Weiran Huang](https://mifa.sjtu.edu.cn/~weiranhuang/). Prior to this, I obtained my bachelor's degree in biomedical engineering from Northeastern University in 2022. My research focuses on large language models (LLMs) and AI agents for scientific discovery. I am currently an intern at Ant Group, working on LLM agents and autoresearch.
+I'm a Ph.D student at School of Biomedical Engineering, University of Science and Technology of China. I'm also pursuing my doctoral studies at the Shanghai Innovation Institute (上海创智学院) through a joint program, advised by Prof. [Xiaosong Wang](https://scholar.google.com/citations?user=c66GnOEAAAAJ&hl=en), Prof. [Xin Gao](http://sibet.cas.cn/sourcedb/zw/yjdw/yjy/201306/t20130621_3879548.html), and Prof. [Weiran Huang](https://mifa.sjtu.edu.cn/~weiranhuang/). Prior to this, I obtained my bachelor's degree in biomedical engineering from Northeastern University in 2022. My research focuses on large language models (LLMs) and AI agents for scientific discovery.
 
 In addition to my academic pursuits, I have a keen interest in sports and game data analysis. I maintain [PAGE](https://ieeexplore.ieee.org/abstract/document/10123061), a large-scale annotated database of professional Go games. I am also the developer of DeepKylin, an AlphaZero-like AI agent for Gomoku. It won the [National Computer Game Tournament](http://computergames.caai.cn/) in both 2020 and 2021.
 
@@ -35,13 +35,15 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 - *2024.06*: &nbsp;🎉🎉 Two papers are accepted at **MICCAI 2024**! 
 - *2023.12*: &nbsp;🎉🎉 Our work is accepted at **IEEE Transactions on Games** (IF=2.3).
 - *2023.05*: &nbsp;🎉🎉 Our work is accepted at **Computers in Biology and Medicine** (IF=7.7).
-- *2022.06*: &nbsp;🎉🎉 Received the **Excellence Scholarship**, Northeastern University, 2022.
 
 # 📖 Education
 - 2024 - present, Ph.D. in Artificial Intelligence, Shanghai Innovation Institute, Shanghai, China 
 - 2024 - present, Ph.D. in Biomedical Engineering, University of Science and Technology of China, Hefei, China 
 - 2022 - 2024, M.Sc. in Biomedical Engineering, University of Science and Technology of China, Hefei, China 
 - 2018 - 2022, B.E. in Biomedical Engineering, Northeastern University, Shenyang, China. 
+
+# 💼 Internships
+- **2026.08 - 2026.11**, Applied Scientist Intern, **Ant Group**. Worked on LLM agents and autoresearch.
 
 # 📝 Publications 
 

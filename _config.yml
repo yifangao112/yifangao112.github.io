@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yifan Gao"
-description              : "AI agents"
+description              : "LLM agents and autoresearch"
 repository               : "yifangao112/yifangao112.github.io"
 google_scholar_stats_use_cdn : true
 
