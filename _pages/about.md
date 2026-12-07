@@ -47,6 +47,32 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/token-learnability.png' alt="Token learnability and teacher uncertainty in on-policy distillation" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+On the Coupling of Token Learnability and Calibration in On-Policy Distillation
+
+**Yifan Gao**, Wei Xia, Xu Xu
+
+**AAAI 2027**
+
+- On-policy distillation can improve reasoning while leaving models overconfident. We show that tokens with greater learning value tend to have more uncertain teacher predictions, and use this relationship to select supervision. This preserves reasoning accuracy while improving confidence calibration on GSM8K and MATH-500.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/fisat3.png' alt="FiSAT3 medical segmentation framework with paired test-time learners" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmentation
+
+**Yifan Gao**, Haoyue Li, Leyi Yu, Xu Xu, Wei Xia
+
+**AAAI 2027**
+
+- A single test-time learner can miss small structures and thin boundaries in medical images. FiSAT³ splits feature channels between two learners and brings their outputs into agreement, using their disagreement to identify uncertain regions. Across nine 2D and 3D benchmarks, it achieves the best average segmentation and boundary scores on both benchmark suites and flags likely errors in a single forward pass.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/reig.png' alt="REIG validation-aware discovery workflow" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
