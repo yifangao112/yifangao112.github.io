@@ -52,7 +52,7 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 
 On the Coupling of Token Learnability and Calibration in On-Policy Distillation
 
-**Yifan Gao**, Wei Xia, Xu Xu
+**Yifan Gao**, Xu Xu
 
 **AAAI 2027**
 
@@ -65,7 +65,7 @@ On the Coupling of Token Learnability and Calibration in On-Policy Distillation
 
 FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmentation
 
-**Yifan Gao**, Haoyue Li, Leyi Yu, Xu Xu, Wei Xia
+**Yifan Gao**, Haoyue Li, Leyi Yu, Xu Xu
 
 **AAAI 2027**
 
