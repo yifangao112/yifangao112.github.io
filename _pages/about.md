@@ -24,7 +24,7 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 Two papers are accepted at **AAAI 2027**.
-- *2026.08*: &nbsp;🎉🎉 One paper is accepted to **EMNLP 2026** main conference.
+- *2026.08*: &nbsp;🎉🎉 One paper is accepted to **EMNLP 2026**.
 - *2026.06*: &nbsp;🎉🎉 Three papers are accepted at **MICCAI 2026**.
 - *2026.04*: &nbsp;🎉🎉 Released **Camyla**, an autonomous research pipeline for medical image segmentation.
 - *2026.01*: &nbsp;🎉🎉 Our work is accepted at **Medical Image Analysis** (IF=14.0).
@@ -43,7 +43,7 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 - 2018 - 2022, B.E. in Biomedical Engineering, Northeastern University, Shenyang, China. 
 
 # 💼 Internships
-- **2026.08 - 2026.11**, Applied Scientist Intern, **Ant Group**. Worked on LLM agents and autoresearch.
+- 2026.08 - 2026.11, Applied Scientist Intern, **Ant Group**. Worked on LLM agents and autoresearch.
 
 # 📝 Publications 
 
@@ -80,7 +80,7 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 
 **Yifan Gao**, Haoyue Li, Yuan Feng, Xin Gao
 
-**EMNLP 2026** main conference
+**EMNLP 2026**
 
 - LLM-based scientific discovery agents often reward surprising results, even when they arise from noise or data leakage. To prioritize reliable findings, we introduce REIG, which uses resampling and statistical validation to guide further experiments. Under the same experimental budget, REIG finds more valid discoveries and fewer false findings than surprise-based rewards.
 </div>
