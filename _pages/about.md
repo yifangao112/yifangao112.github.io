@@ -56,7 +56,7 @@ On the Coupling of Token Learnability and Calibration in On-Policy Distillation
 
 **AAAI 2027**
 
-- On-policy distillation can improve reasoning while leaving models overconfident. We show that tokens with greater learning value tend to have more uncertain teacher predictions, and use this relationship to select supervision. This preserves reasoning accuracy while improving confidence calibration on GSM8K and MATH-500.
+- On-policy distillation can improve reasoning while leaving models overconfident. We show that tokens with greater learning value tend to have more uncertain teacher predictions, and use this relationship to select supervision. This preserves reasoning accuracy while improving confidence calibration on mathematical reasoning datasets.
 </div>
 </div>
 
