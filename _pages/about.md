@@ -28,13 +28,11 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 - *2026.06*: &nbsp;🎉🎉 Three papers are accepted at **MICCAI 2026**.
 - *2026.04*: &nbsp;🎉🎉 Released **Camyla**, an autonomous research pipeline for medical image segmentation.
 - *2026.01*: &nbsp;🎉🎉 Our work is accepted at **Medical Image Analysis** (IF=14.0).
-- *2025.07*: &nbsp;🎉🎉 Two papers are accepted at **Engineering Applications of Artificial Intelligence** (IF=8.0).
 - *2025.06*: &nbsp;🎉🎉 Three papers are accepted at **MICCAI 2025**.
 - *2025.01*: &nbsp;🎉🎉 Our work is accepted at **International Journal of Surgery** (IF=12.5).
 - *2024.11*: &nbsp;🎉🎉 Received the **Shenyang Natural Science Academic Achievement** (First Prize, First Student Contributor), 2024.
 - *2024.06*: &nbsp;🎉🎉 Two papers are accepted at **MICCAI 2024**! 
 - *2023.12*: &nbsp;🎉🎉 Our work is accepted at **IEEE Transactions on Games** (IF=2.3).
-- *2023.05*: &nbsp;🎉🎉 Our work is accepted at **Computers in Biology and Medicine** (IF=7.7).
 
 # 📖 Education
 - 2024 - present, Ph.D. in Artificial Intelligence, Shanghai Innovation Institute, Shanghai, China 
