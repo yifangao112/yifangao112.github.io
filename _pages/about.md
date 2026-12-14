@@ -41,7 +41,7 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 - 2018 - 2022, B.E. in Biomedical Engineering, Northeastern University, Shenyang, China. 
 
 # 💼 Internships
-- 2026.08 - 2026.11, Applied Scientist Intern, **Ant Group**. Worked on LLM agents and autoresearch.
+- 2026.08 - 2026.11, Applied Scientist Intern, Ant Group. Worked on LLM agents and autoresearch.
 
 # 📝 Publications 
 
@@ -81,6 +81,19 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 **EMNLP 2026**
 
 - LLM-based scientific discovery agents often reward surprising results, even when they arise from noise or data leakage. To prioritize reliable findings, we introduce REIG, which uses resampling and statistical validation to guide further experiments. Under the same experimental budget, REIG finds more valid discoveries and fewer false findings than surprise-based rewards.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">MICCAI 2026</div><img src='images/dinounet.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Dino U-Net: Exploiting High-Fidelity Dense Features from Foundation Models for Medical Image Segmentation](https://arxiv.org/abs/2508.20909)
+
+**Yifan Gao**, Haoyue Li, Feng Yuan, Xiaosong Wang, Xin Gao
+
+**MICCAI 2026** [**Project**](https://github.com/yifangao112/DinoUNet)
+
+- Dino U-Net exploits high-fidelity dense features from the DINOv3 foundation model for medical image segmentation. It features a fidelity-aware projection module to preserve feature quality, achieving state-of-the-art performance and scalability across diverse medical imaging datasets.
 </div>
 </div>
 
@@ -133,19 +146,6 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 **MICCAI 2025** [**Project**](https://github.com/yifangao112/CAA-Seg)
 
 - CAA-Seg addresses spatial misalignment and intensity variations in multi-sequence CMR images through selective slice alignment and hierarchical feature alignment. It achieves superior performance in myocardial lesion segmentation, particularly for myocardial infarction, on a large-scale dataset.
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">MICCAI 2026</div><img src='images/dinounet.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Dino U-Net: Exploiting High-Fidelity Dense Features from Foundation Models for Medical Image Segmentation](https://arxiv.org/abs/2508.20909)
-
-**Yifan Gao**, Haoyue Li, Feng Yuan, Xiaosong Wang, Xin Gao
-
-**MICCAI 2026** [**Project**](https://github.com/yifangao112/DinoUNet)
-
-- Dino U-Net exploits high-fidelity dense features from the DINOv3 foundation model for medical image segmentation. It features a fidelity-aware projection module to preserve feature quality, achieving state-of-the-art performance and scalability across diverse medical imaging datasets.
 </div>
 </div>
 
