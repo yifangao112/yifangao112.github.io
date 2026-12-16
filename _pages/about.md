@@ -208,6 +208,8 @@ Bingyu Liang#, **Yifan Gao#**, Taibao Wang, Lei Zhang, Qin Wang
 
 - [MedRAG-SCA: A Retrieval-Augmented Self-Correcting Agent for Clinically Compliant Cross-Modality MRI Synthesis](https://link.springer.com/chapter/10.1007/978-3-032-38189-7_26), Feng Yuan, **Yifan Gao**, Haoyue Li, Xin Gao, **MICCAI 2026**
 
+- [ACDA: Anatomically constrained distribution alignment for robust medical image segmentation](https://doi.org/10.1016/j.knosys.2026.115749), **Yifan Gao**, Xiaosong Wang, Xin Gao, **Knowledge-Based Systems**, 2026
+
 - [Prior-driven refinement network for small organ-at-risk segmentation in head and neck cancer](https://www.sciencedirect.com/science/article/abs/pii/S0952197625016070), Taibao Wang#, **Yifan Gao#**, Bingyu Liang, Qin Wang, **Engineering Applications of Artificial Intelligence**, 2025
 
 - [An unsupervised anatomy-aware dual-constraint cascade network for lung computed tomography deformable image registration](https://www.sciencedirect.com/science/article/pii/S0952197625015507), Wenbin Wu, **Yifan Gao**, Xin Jin, Rui Zhang, Yuemei Pan, Xin Gao, **Engineering Applications of Artificial Intelligence**, 2025
