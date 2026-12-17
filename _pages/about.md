@@ -55,7 +55,7 @@ CAES: Cost-Aware Experiment Selection via Online Shadow Prices for Autonomous Re
 
 **ICLR 2027** [OpenReview](https://openreview.net/forum?id=QIfIKZ1qGX)
 
-- Research agents can spend their compute budget before the most promising experiments arrive. CAES adjusts the price of compute as the budget changes, helping agents decide which experiments to skip, test briefly, or run in full. Across three benchmarks, CAES came closer to the result of running every experiment in 419 of 520 comparisons against ten baselines.
+- Autonomous research agents can generate far more experimental ideas than they can afford to test. How should they decide which experiments are worth running under a limited compute budget? We propose CAES, which introduces online shadow pricing to dynamically balance the expected scientific gains of current experiments against the opportunity cost of future research. Across three benchmarks, CAES outperforms ten existing methods while using only 5% to 40% of the compute required to run all experiments.
 </div>
 </div>
 
@@ -68,7 +68,7 @@ AlphaClick: Scaling Interactive Medical Image Segmentation at Test-time via Mont
 
 **ICLR 2027** [OpenReview](https://openreview.net/forum?id=jsXr3lFB0R)
 
-- A click that improves a segmentation mask immediately may leave errors that are hard to fix later. AlphaClick uses Monte Carlo tree search to simulate several sequences of corrective clicks before choosing the next one. Across 80 medical imaging datasets, it reached a Dice score of 0.69 after ten clicks, compared with 0.43 for the strongest automatic prompting baseline.
+- Interactive medical image segmentation models such as SAM rely on human clicks to correct segmentation errors, making large-scale annotation expensive. Existing methods automate this process but select each click without considering its impact on subsequent corrections. We propose AlphaClick, which uses Monte Carlo tree search to plan multiple clicks ahead. Across 80 medical imaging datasets, AlphaClick substantially outperforms existing automatic prompting methods, with segmentation accuracy improving as more computation is allocated at test time.
 </div>
 </div>
 
@@ -81,7 +81,7 @@ On the Coupling of Token Learnability and Calibration in On-Policy Distillation
 
 **AAAI 2027**
 
-- On-policy distillation can improve reasoning while leaving models overconfident. We show that tokens with greater learning value tend to have more uncertain teacher predictions, and use this relationship to select supervision. This preserves reasoning accuracy while improving confidence calibration on mathematical reasoning datasets.
+- On-policy distillation allows smaller language models to improve their reasoning by learning from stronger teachers. However, better reasoning accuracy does not necessarily mean that models know when they are wrong. We find that the tokens most valuable for learning are often those where the teacher is less certain. Based on this observation, we develop a token selection strategy that improves confidence calibration without sacrificing reasoning accuracy on mathematical reasoning datasets.
 </div>
 </div>
 
@@ -94,7 +94,7 @@ FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmenta
 
 **AAAI 2027**
 
-- A single test-time learner can miss small structures and thin boundaries in medical images. FiSAT³ splits feature channels between two learners and brings their outputs into agreement, using their disagreement to identify uncertain regions. Across nine 2D and 3D benchmarks, it achieves the best average segmentation and boundary scores on both benchmark suites and flags likely errors in a single forward pass.
+- Medical image segmentation models often struggle with images from unfamiliar hospitals or scanners. Test-time training allows models to adapt to new images without annotations, but it remains difficult to determine where their predictions are unreliable. We propose FiSAT³, which uses agreement between two complementary learners to improve segmentation and their disagreement to identify potential errors. Across nine 2D and 3D benchmarks, FiSAT³ achieves the best average segmentation and boundary accuracy.
 </div>
 </div>
 
@@ -120,7 +120,7 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 
 **MICCAI 2026** [**Project**](https://github.com/yifangao112/DinoUNet)
 
-- Dino U-Net exploits high-fidelity dense features from the DINOv3 foundation model for medical image segmentation. It features a fidelity-aware projection module to preserve feature quality, achieving state-of-the-art performance and scalability across diverse medical imaging datasets.
+- Vision foundation models such as DINOv3 capture rich visual information, but adapting these features to medical image segmentation can lead to the loss of fine anatomical details. We propose Dino U-Net, which preserves the spatial information learned by DINOv3 when transferring its features to a segmentation network. Dino U-Net achieves state-of-the-art performance across diverse medical imaging datasets and scales effectively with larger backbones.
 </div>
 </div>
 
@@ -133,7 +133,7 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 
 **arXiv 2026** [**Project**](https://github.com/yifangao112/Camyla) [**arXiv**](https://arxiv.org/abs/2604.10696)
 
-- Camyla is an autonomous research pipeline for medical image segmentation that takes a dataset in and produces complete research manuscripts end-to-end. It combines literature-grounded idea generation, QWBE-based experiment search, OpenHands-driven code execution, and automated paper writing, outperforming strong per-dataset baselines on 24 of 31 CamylaBench datasets.
+- Can an AI agent independently conduct a research project starting from a medical imaging dataset? We introduce Camyla, an autonomous research agent that reviews the literature, identifies open problems, designs and tests new segmentation architectures, and writes a complete research paper. Camyla refines its ideas based on experimental results and outperforms strong dataset-specific baselines on 24 of 31 datasets in CamylaBench. In a blinded evaluation, human reviewers rated the quality of Camyla’s manuscripts as comparable to that of papers published in T2 journals in the field, such as IEEE Journal of Biomedical and Health Informatics (JBHI) and Computer Methods and Programs in Biomedicine (CMPB).
 </div>
 </div>
 
@@ -146,7 +146,7 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 
 **Medical Image Analysis** [**Project**](https://www.sciencedirect.com/science/article/abs/pii/S1361841525004530)
 
-- This paper proposes CIA-Net, a novel hybrid architecture for ovarian tumor segmentation that treats T2-weighted MRI as the primary modality while selectively integrating complementary features from minor modalities to reduce noise and redundancy.
+- Different MRI sequences provide complementary information about ovarian tumors, but combining them indiscriminately can introduce noise and redundant information. We propose CIA-Net, which uses T2-weighted MRI as the primary source of anatomical information and selectively incorporates useful features from other sequences to improve ovarian tumor segmentation.
 </div>
 </div>
 
@@ -159,7 +159,7 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 
 **MICCAI 2025** [**Project**](https://github.com/yifangao112/SafeClick)
 
-- SafeClick is an error-tolerant interactive segmentation approach that uses hierarchical expert consensus to handle imperfect user prompts. As a plug-and-play module compatible with foundation models like SAM 2, it significantly improves segmentation accuracy and robustness across 15 public datasets.
+- Interactive segmentation models such as SAM 2 typically assume that users provide accurate clicks. In practice, even a single misplaced click can lead to substantial segmentation errors. We introduce SafeClick, a plug-and-play module that uses consensus among multiple experts to reduce the impact of inaccurate clicks. SafeClick improves segmentation accuracy and robustness across 15 public datasets.
 </div>
 </div>
 
@@ -172,7 +172,7 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 
 **MICCAI 2025** [**Project**](https://github.com/yifangao112/CAA-Seg)
 
-- CAA-Seg addresses spatial misalignment and intensity variations in multi-sequence CMR images through selective slice alignment and hierarchical feature alignment. It achieves superior performance in myocardial lesion segmentation, particularly for myocardial infarction, on a large-scale dataset.
+- Different cardiac MRI sequences reveal complementary information about myocardial lesions, but the same anatomical structure may appear at different positions and intensities across sequences. We propose CAA-Seg, which aligns corresponding image slices and anatomical features across sequences to improve myocardial lesion segmentation, particularly for myocardial infarction.
 </div>
 </div>
 
@@ -185,7 +185,7 @@ Bingyu Liang#, **Yifan Gao#**, Taibao Wang, Lei Zhang, Qin Wang
 
 **International Journal of Surgery** [**Project**](https://pubmed.ncbi.nlm.nih.gov/39869389/)
 
-- Six multimodal large language models (MLLMs) were evaluated across 6 image types, 169 images, and 1084 open-ended clinical questions in laryngeal cancer surgery. Advanced MLLMs demonstrate high accuracy (up to 79.43%) in interpreting diverse image modalities, with commercial models outperforming open-source alternatives.
+- Can multimodal large language models interpret medical images and answer clinical questions in laryngeal cancer surgery? We evaluated six models on 1,084 open-ended clinical questions covering six types of medical images. The best-performing model achieved an accuracy of 79.43%, with commercial models consistently outperforming their open-source counterparts.
  
 </div>
 </div>
@@ -199,7 +199,7 @@ Bingyu Liang#, **Yifan Gao#**, Taibao Wang, Lei Zhang, Qin Wang
 
 **MICCAI 2024** [**Project**](https://github.com/yifangao112/DeSAM)
 
-- DeSAM addresses the performance degradation of SAM in automatic segmentation scenarios. By decoupling the mask generation process from prompts and introducing prompt-relevant IoU and prompt-decoupled mask modules, DeSAM achieves state-of-the-art performance in two public datasets. 
+- The Segment Anything Model (SAM) relies on accurate human prompts to produce high-quality segmentation masks. When these prompts are generated automatically, small errors can substantially degrade segmentation accuracy. We propose DeSAM, which reduces the dependence of mask generation on prompt accuracy, making SAM more reliable for fully automatic medical image segmentation. DeSAM achieves state-of-the-art performance on two public datasets.
 </div>
 </div>
 
@@ -212,7 +212,7 @@ Bingyu Liang#, **Yifan Gao#**, Taibao Wang, Lei Zhang, Qin Wang
 
 **MICCAI 2024** [**Project**](https://link.springer.com/chapter/10.1007/978-3-031-72120-5_41)
 
-- We developed MBA-Net, a novel architecture for ovarian tumor segmentation that integrates the Segment Anything Model (SAM) with domain-specific knowledge through bidirectional feature aggregation. MBA-Net demonstrates superior accuracy, robustness to tumor heterogeneity, and strong generalization capability across different clinical sites. 
+- Ovarian tumors vary considerably in size, shape, and appearance, making them difficult to segment across patients and hospitals. We propose MBA-Net, which combines the general visual knowledge of SAM with features learned specifically for ovarian tumors. MBA-Net improves segmentation accuracy and generalizes well across different clinical sites.
 </div>
 </div>
 
