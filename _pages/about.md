@@ -94,7 +94,7 @@ FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmenta
 
 **AAAI 2027**
 
-- Like Mamba, test-time training (TTT) offers an efficient way to combine information across an entire image. A TTT layer learns a small model for each image during the forward pass. A single model can miss small structures and fine boundaries. FiSAT³ splits the feature channels between two learners, brings their outputs into agreement, and uses their initial disagreement to flag likely errors. Across nine 2D and 3D benchmarks, FiSAT³ achieves the best average segmentation and boundary accuracy.
+- In medical image segmentation, test-time training (TTT) layers capture global context by fitting an image-specific state during the forward pass. A single fit can be unstable, especially around thin boundaries and small structures. FiSAT³ splits the feature channels between two independent learners and brings their outputs into agreement to stabilize predictions. Their initial disagreement highlights likely errors without an extra forward pass. Across nine benchmarks, FiSAT³ achieved the best mean Dice and HD95 scores in both 2D and 3D segmentation.
 </div>
 </div>
 
