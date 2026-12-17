@@ -23,6 +23,7 @@ I'm a Ph.D student at School of Biomedical Engineering, University of Science an
 In addition to my academic pursuits, I have a keen interest in sports and game data analysis. I maintain [PAGE](https://ieeexplore.ieee.org/abstract/document/10123061), a large-scale annotated database of professional Go games. I am also the developer of DeepKylin, an AlphaZero-like AI agent for Gomoku. It won the [National Computer Game Tournament](http://computergames.caai.cn/) in both 2020 and 2021.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two papers are accepted at **ICLR 2027**.
 - *2026.12*: &nbsp;🎉🎉 Two papers are accepted at **AAAI 2027**.
 - *2026.08*: &nbsp;🎉🎉 One paper is accepted to **EMNLP 2026**.
 - *2026.06*: &nbsp;🎉🎉 Three papers are accepted at **MICCAI 2026**.
@@ -44,6 +45,32 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 - 2026.08 - 2026.11, Applied Scientist Intern, Ant Group. Worked on LLM agents and autoresearch.
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/caes.png' alt="CAES experiment selection and budget feedback" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+CAES: Cost-Aware Experiment Selection via Online Shadow Prices for Autonomous Research
+
+**Yifan Gao**<sup title="Equal contribution">#</sup>, Haoyue Li<sup title="Equal contribution">#</sup>, Feng Yuan, Xiuqi Li, Xu Xu<sup title="Corresponding author">✉</sup>, Weiran Huang<sup title="Corresponding author">✉</sup>
+
+**ICLR 2027** [OpenReview](https://openreview.net/forum?id=QIfIKZ1qGX)
+
+- Research agents can spend their compute budget before the most promising experiments arrive. CAES adjusts the price of compute as the budget changes, helping agents decide which experiments to skip, test briefly, or run in full. Across three benchmarks, CAES came closer to the result of running every experiment in 419 of 520 comparisons against ten baselines.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/alphaclick.png' alt="AlphaClick training and Monte Carlo tree search for corrective clicks" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+AlphaClick: Scaling Interactive Medical Image Segmentation at Test-time via Monte Carlo Tree Search
+
+**Yifan Gao**<sup title="Equal contribution">#</sup>, Xu Xu<sup title="Equal contribution">#</sup>, Feng Yuan<sup title="Equal contribution">#</sup>, Haoyue Li, Xu Zhang, Chong Fu, Xin Gao
+
+**ICLR 2027** [OpenReview](https://openreview.net/forum?id=jsXr3lFB0R)
+
+- A click that improves a segmentation mask immediately may leave errors that are hard to fix later. AlphaClick uses Monte Carlo tree search to simulate several sequences of corrective clicks before choosing the next one. Across 80 medical imaging datasets, it reached a Dice score of 0.69 after ten clicks, compared with 0.43 for the strongest automatic prompting baseline.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/token-learnability.png' alt="Token learnability and teacher uncertainty in on-policy distillation" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
