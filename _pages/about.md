@@ -25,9 +25,9 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 Two papers are accepted at **ICLR 2027**.
 - *2026.12*: &nbsp;🎉🎉 Two papers are accepted at **AAAI 2027**.
-- *2026.08*: &nbsp;🎉🎉 One paper is accepted to **EMNLP 2026**.
+- *2026.08*: &nbsp;🎉🎉 One paper is accepted at **EMNLP 2026**.
 - *2026.06*: &nbsp;🎉🎉 Three papers are accepted at **MICCAI 2026**.
-- *2026.04*: &nbsp;🎉🎉 Released **Camyla**, an autonomous research pipeline for medical image segmentation.
+- *2026.04*: &nbsp;🎉🎉 Released **Camyla**, an autonomous research agent for medical image segmentation.
 - *2026.01*: &nbsp;🎉🎉 Our work is accepted at **Medical Image Analysis** (IF=14.0).
 - *2025.06*: &nbsp;🎉🎉 Three papers are accepted at **MICCAI 2025**.
 - *2025.01*: &nbsp;🎉🎉 Our work is accepted at **International Journal of Surgery** (IF=12.5).
