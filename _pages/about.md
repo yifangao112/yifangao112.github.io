@@ -94,7 +94,7 @@ FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmenta
 
 **AAAI 2027**
 
-- Medical image segmentation models often struggle with images from unfamiliar hospitals or scanners. Test-time training allows models to adapt to new images without annotations, but it remains difficult to determine where their predictions are unreliable. We propose FiSAT³, which uses agreement between two complementary learners to improve segmentation and their disagreement to identify potential errors. Across nine 2D and 3D benchmarks, FiSAT³ achieves the best average segmentation and boundary accuracy.
+- Like Mamba, test-time training (TTT) offers an efficient way to combine information across an entire image. A TTT layer learns a small model for each image during the forward pass. A single model can miss small structures and fine boundaries. FiSAT³ splits the feature channels between two learners, brings their outputs into agreement, and uses their initial disagreement to flag likely errors. Across nine 2D and 3D benchmarks, FiSAT³ achieves the best average segmentation and boundary accuracy.
 </div>
 </div>
 
@@ -107,7 +107,7 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 
 **EMNLP 2026**
 
-- LLM-based scientific discovery agents often reward surprising results, even when they arise from noise or data leakage. To prioritize reliable findings, we introduce REIG, which uses resampling and statistical validation to guide further experiments. Under the same experimental budget, REIG finds more valid discoveries and fewer false findings than surprise-based rewards.
+- LLM-based scientific discovery agents often reward surprising results, but surprising findings are not always reliable. To prioritize reliable findings, we introduce REIG, which uses resampling and statistical validation to guide further experiments. Under the same experimental budget, REIG finds more valid discoveries and fewer false findings than surprise-based rewards.
 </div>
 </div>
 
