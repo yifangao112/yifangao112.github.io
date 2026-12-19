@@ -49,11 +49,11 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/caes.png' alt="CAES experiment selection and budget feedback" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-CAES: Cost-Aware Experiment Selection via Online Shadow Prices for Autonomous Research
+[CAES: Cost-Aware Experiment Selection via Online Shadow Prices for Autonomous Research](https://openreview.net/forum?id=QIfIKZ1qGX)
 
-**Yifan Gao**<sup title="Equal contribution">#</sup>, Haoyue Li<sup title="Equal contribution">#</sup>, Feng Yuan, Xiuqi Li, Xu Xu<sup title="Corresponding author">✉</sup>, Weiran Huang<sup title="Corresponding author">✉</sup>
+**Yifan Gao**, Haoyue Li, Feng Yuan, Xiuqi Li, Xu Xu, Weiran Huang
 
-**ICLR 2027** [OpenReview](https://openreview.net/forum?id=QIfIKZ1qGX)
+**ICLR 2027**
 
 - Autonomous research agents can generate far more experimental ideas than they can afford to test. How should they decide which experiments are worth running under a limited compute budget? We propose CAES, which introduces online shadow pricing to dynamically balance the expected scientific gains of current experiments against the opportunity cost of future research. Across three benchmarks, CAES outperforms ten existing methods while using only 5% to 40% of the compute required to run all experiments.
 </div>
@@ -62,11 +62,11 @@ CAES: Cost-Aware Experiment Selection via Online Shadow Prices for Autonomous Re
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/alphaclick.png' alt="AlphaClick training and Monte Carlo tree search for corrective clicks" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-AlphaClick: Scaling Interactive Medical Image Segmentation at Test-time via Monte Carlo Tree Search
+[AlphaClick: Scaling Interactive Medical Image Segmentation at Test-time via Monte Carlo Tree Search](https://openreview.net/forum?id=jsXr3lFB0R)
 
-**Yifan Gao**<sup title="Equal contribution">#</sup>, Xu Xu<sup title="Equal contribution">#</sup>, Feng Yuan<sup title="Equal contribution">#</sup>, Haoyue Li, Xu Zhang, Chong Fu, Xin Gao
+**Yifan Gao**, Xu Xu, Feng Yuan, Haoyue Li, Xu Zhang, Chong Fu, Xin Gao
 
-**ICLR 2027** [OpenReview](https://openreview.net/forum?id=jsXr3lFB0R)
+**ICLR 2027**
 
 - Interactive medical image segmentation models such as SAM rely on human clicks to correct segmentation errors, making large-scale annotation expensive. Existing methods automate this process but select each click without considering its impact on subsequent corrections. We propose AlphaClick, which uses Monte Carlo tree search to plan multiple clicks ahead. Across 80 medical imaging datasets, AlphaClick substantially outperforms existing automatic prompting methods, with segmentation accuracy improving as more computation is allocated at test time.
 </div>
@@ -101,7 +101,7 @@ FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmenta
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/reig.png' alt="REIG validation-aware discovery workflow" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific Discovery
+[When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific Discovery](https://aclanthology.org/2026.emnlp-main.245/)
 
 **Yifan Gao**, Haoyue Li, Yuan Feng, Xin Gao
 
@@ -155,7 +155,7 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 
 [SafeClick: Error-Tolerant Interactive Segmentation of Any Medical Volumes via Hierarchical Expert Consensus](https://link.springer.com/chapter/10.1007/978-3-032-04965-0_46)
 
-**Yifan Gao#**, Jiaxi Sheng#, Wenbin Wu, Haoyue Li, Yaoxian Dong, Chaoyang Ge, Feng Yuan, Xin Gao
+**Yifan Gao**, Jiaxi Sheng, Wenbin Wu, Haoyue Li, Yaoxian Dong, Chaoyang Ge, Feng Yuan, Xin Gao
 
 **MICCAI 2025** [**Project**](https://github.com/yifangao112/SafeClick)
 
@@ -181,7 +181,7 @@ When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific 
 
 [Multimodal Large Language Models Address Clinical Queries in Laryngeal Cancer Surgery: A Comparative Evaluation of Image Interpretation Across Different Models](https://pubmed.ncbi.nlm.nih.gov/39869389/)
 
-Bingyu Liang#, **Yifan Gao#**, Taibao Wang, Lei Zhang, Qin Wang
+Bingyu Liang, **Yifan Gao**, Taibao Wang, Lei Zhang, Qin Wang
 
 **International Journal of Surgery** [**Project**](https://pubmed.ncbi.nlm.nih.gov/39869389/)
 
@@ -237,17 +237,17 @@ Bingyu Liang#, **Yifan Gao#**, Taibao Wang, Lei Zhang, Qin Wang
 
 - [ACDA: Anatomically constrained distribution alignment for robust medical image segmentation](https://doi.org/10.1016/j.knosys.2026.115749), **Yifan Gao**, Xiaosong Wang, Xin Gao, **Knowledge-Based Systems**, 2026
 
-- [Prior-driven refinement network for small organ-at-risk segmentation in head and neck cancer](https://www.sciencedirect.com/science/article/abs/pii/S0952197625016070), Taibao Wang#, **Yifan Gao#**, Bingyu Liang, Qin Wang, **Engineering Applications of Artificial Intelligence**, 2025
+- [Prior-driven refinement network for small organ-at-risk segmentation in head and neck cancer](https://www.sciencedirect.com/science/article/abs/pii/S0952197625016070), Taibao Wang, **Yifan Gao**, Bingyu Liang, Qin Wang, **Engineering Applications of Artificial Intelligence**, 2025
 
 - [An unsupervised anatomy-aware dual-constraint cascade network for lung computed tomography deformable image registration](https://www.sciencedirect.com/science/article/pii/S0952197625015507), Wenbin Wu, **Yifan Gao**, Xin Jin, Rui Zhang, Yuemei Pan, Xin Gao, **Engineering Applications of Artificial Intelligence**, 2025
 
 - [EG-Net: An Edge-Guided Network for Rigid Registration of Laparoscopic Low-Overlap Point Clouds](https://ieeexplore.ieee.org/abstract/document/9619111), Wenbin Wu, **Yifan Gao**, Yixiu Wang, Jiayi Zhang, Yiming Zhao, Xin Gao, **MICCAI 2025**
 
-- [An Anatomy-aware Framework for Automatic Segmentation of Parotid Tumor from Multimodal MRI](https://www.sciencedirect.com/science/article/abs/pii/S0010482523004651), **Yifan Gao#**, Yin Dai#, Fayu Liu, Weibing Chen, Lifu Shi, **Computers in Biology and Medicine**, 2023. [**Project**](https://github.com/yifangao112/PTNet)
+- [An Anatomy-aware Framework for Automatic Segmentation of Parotid Tumor from Multimodal MRI](https://www.sciencedirect.com/science/article/abs/pii/S0010482523004651), **Yifan Gao**, Yin Dai, Fayu Liu, Weibing Chen, Lifu Shi, **Computers in Biology and Medicine**, 2023. [**Project**](https://github.com/yifangao112/PTNet)
 
 - [PGD: A Large-scale Professional Go Dataset for Data-driven Analytics](https://ieeexplore.ieee.org/abstract/document/9893704), **Yifan Gao**, **IEEE Conference on Games**, 2022
 
-- [Efficiently Mastering the Game of NoGo with Deep Reinforcement Learning Supported by Domain Knowledge](https://www.mdpi.com/2079-9292/10/13/1533), **Yifan Gao#**, Lezhou Wu#, **Electronics**, 2021
+- [Efficiently Mastering the Game of NoGo with Deep Reinforcement Learning Supported by Domain Knowledge](https://www.mdpi.com/2079-9292/10/13/1533), **Yifan Gao**, Lezhou Wu, **Electronics**, 2021
 
 - [GomokuNet: A Novel UNet-style Network for Gomoku Zero Learning via Exploiting Positional Information and Multiscale Features](https://ieeexplore.ieee.org/abstract/document/9619111), **Yifan Gao**, Lezhou Wu, Haoyue Li, **IEEE Conference on Games**, 2021
 
