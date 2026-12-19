@@ -111,19 +111,6 @@ FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmenta
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">MICCAI 2026</div><img src='images/dinounet.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Dino U-Net: Exploiting High-Fidelity Dense Features from Foundation Models for Medical Image Segmentation](https://arxiv.org/abs/2508.20909)
-
-**Yifan Gao**, Haoyue Li, Feng Yuan, Xiaosong Wang, Xin Gao
-
-**MICCAI 2026** [**Project**](https://github.com/yifangao112/DinoUNet)
-
-- Vision foundation models such as DINOv3 capture rich visual information, but adapting these features to medical image segmentation can lead to the loss of fine anatomical details. We propose Dino U-Net, which preserves the spatial information learned by DINOv3 when transferring its features to a segmentation network. Dino U-Net achieves state-of-the-art performance across diverse medical imaging datasets and scales effectively with larger backbones.
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/camyla.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -230,6 +217,8 @@ Bingyu Liang, **Yifan Gao**, Taibao Wang, Lei Zhang, Qin Wang
 </div>
 
 - [Predicting major adverse cardiovascular events from incomplete clinical data through interpretable multimodal AI system](https://www.nature.com/articles/s41746-026-03008-3), Shaohao Rui, Jinyi Xiang, Haoyang Su, **Yifan Gao**, Xingyu Chen, Tingxuan Yin, Lei Zhao, Xiaosong Wang, Lian-Ming Wu, **npj Digital Medicine**, 2026
+
+- [Dino U-Net: Exploiting High-Fidelity Dense Features from Foundation Models for Medical Image Segmentation](https://arxiv.org/abs/2508.20909), Haoyue Li, **Yifan Gao**, Feng Yuan, Xiaosong Wang, Xin Gao, **MICCAI 2026** [**Project**](https://github.com/yifangao112/DinoUNet)
 
 - [FermatSyn: SAM2-Enhanced Bidirectional Mamba with Isotropic Spiral Scanning for Multi-Modal Medical Image Synthesis](https://link.springer.com/chapter/10.1007/978-3-032-38062-3_22), Feng Yuan, **Yifan Gao**, Haoyue Li, Xin Gao, **MICCAI 2026**
 
