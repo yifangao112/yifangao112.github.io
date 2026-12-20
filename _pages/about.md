@@ -100,7 +100,7 @@ On the Coupling of Token Learnability and Calibration in On-Policy Distillation
 </div>
 </div>
 
-## Medical Imaging and Game AI
+## Medical Imaging Analysis and others
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/alphaclick.png' alt="AlphaClick training and Monte Carlo tree search for corrective clicks" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
