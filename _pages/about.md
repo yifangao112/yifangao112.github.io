@@ -46,6 +46,8 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 
 # 📝 Publications 
 
+## Large Language Models and AI Agents
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/caes.png' alt="CAES experiment selection and budget feedback" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -59,19 +61,6 @@ In addition to my academic pursuits, I have a keen interest in sports and game d
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/alphaclick.png' alt="AlphaClick training and Monte Carlo tree search for corrective clicks" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[AlphaClick: Scaling Interactive Medical Image Segmentation at Test-time via Monte Carlo Tree Search](https://openreview.net/forum?id=jsXr3lFB0R)
-
-**Yifan Gao**, Xu Xu, Feng Yuan, Haoyue Li, Xu Zhang, Chong Fu, Xin Gao
-
-**ICLR 2027**
-
-- Interactive medical image segmentation models such as SAM rely on human clicks to correct segmentation errors, making large-scale annotation expensive. Existing methods automate this process but select each click without considering its impact on subsequent corrections. We propose AlphaClick, which uses Monte Carlo tree search to plan multiple clicks ahead. Across 80 medical imaging datasets, AlphaClick substantially outperforms existing automatic prompting methods, with segmentation accuracy improving as more computation is allocated at test time.
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/token-learnability.png' alt="Token learnability and teacher uncertainty in on-policy distillation" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -82,19 +71,6 @@ On the Coupling of Token Learnability and Calibration in On-Policy Distillation
 **AAAI 2027**
 
 - On-policy distillation allows smaller language models to improve their reasoning by learning from stronger teachers. However, better reasoning accuracy does not necessarily mean that models know when they are wrong. We find that the tokens most valuable for learning are often those where the teacher is less certain. Based on this observation, we develop a token selection strategy that improves confidence calibration without sacrificing reasoning accuracy on mathematical reasoning datasets.
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/fisat3.png' alt="FiSAT3 medical segmentation framework with paired test-time learners" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmentation
-
-**Yifan Gao**, Haoyue Li, Leyi Yu, Xu Xu
-
-**AAAI 2027**
-
-- In medical image segmentation, test-time training (TTT) layers capture global context by fitting an image-specific state during the forward pass. A single fit can be unstable, especially around thin boundaries and small structures. FiSAT³ splits the feature channels between two independent learners and brings their outputs into agreement to stabilize predictions. Their initial disagreement highlights likely errors without an extra forward pass. Across nine benchmarks, FiSAT³ achieved the best mean Dice and HD95 scores in both 2D and 3D segmentation.
 </div>
 </div>
 
@@ -121,6 +97,34 @@ FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmenta
 **arXiv 2026** [**Project**](https://github.com/yifangao112/Camyla) [**arXiv**](https://arxiv.org/abs/2604.10696)
 
 - Can an AI agent independently conduct a research project starting from a medical imaging dataset? We introduce Camyla, an autonomous research agent that reviews the literature, identifies open problems, designs and tests new segmentation architectures, and writes a complete research paper. Camyla refines its ideas based on experimental results and outperforms strong dataset-specific baselines on 24 of 31 datasets in CamylaBench. In a blinded evaluation, human reviewers rated the quality of Camyla’s manuscripts as comparable to that of papers published in T2 journals in the field, such as IEEE Journal of Biomedical and Health Informatics (JBHI) and Computer Methods and Programs in Biomedicine (CMPB).
+</div>
+</div>
+
+## Medical Imaging and Game AI
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/alphaclick.png' alt="AlphaClick training and Monte Carlo tree search for corrective clicks" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[AlphaClick: Scaling Interactive Medical Image Segmentation at Test-time via Monte Carlo Tree Search](https://openreview.net/forum?id=jsXr3lFB0R)
+
+**Yifan Gao**, Xu Xu, Feng Yuan, Haoyue Li, Xu Zhang, Chong Fu, Xin Gao
+
+**ICLR 2027**
+
+- Interactive medical image segmentation models such as SAM rely on human clicks to correct segmentation errors, making large-scale annotation expensive. Existing methods automate this process but select each click without considering its impact on subsequent corrections. We propose AlphaClick, which uses Monte Carlo tree search to plan multiple clicks ahead. Across 80 medical imaging datasets, AlphaClick substantially outperforms existing automatic prompting methods, with segmentation accuracy improving as more computation is allocated at test time.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/fisat3.png' alt="FiSAT3 medical segmentation framework with paired test-time learners" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+FiSAT³: Fitted-State Agreement in Test-Time Training for Medical Image Segmentation
+
+**Yifan Gao**, Haoyue Li, Leyi Yu, Xu Xu
+
+**AAAI 2027**
+
+- In medical image segmentation, test-time training (TTT) layers capture global context by fitting an image-specific state during the forward pass. A single fit can be unstable, especially around thin boundaries and small structures. FiSAT³ splits the feature channels between two independent learners and brings their outputs into agreement to stabilize predictions. Their initial disagreement highlights likely errors without an extra forward pass. Across nine benchmarks, FiSAT³ achieved the best mean Dice and HD95 scores in both 2D and 3D segmentation.
 </div>
 </div>
 
